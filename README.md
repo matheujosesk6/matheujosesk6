@@ -1,16 +1,15 @@
-## Hi there 👋
+# Matheus José
 
-<!--
-**matheujosesk6/matheujosesk6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Tenho 16 anos, estou concluindo o ensino médio. Faço curso em eletrônica, sistema operacionais, montagem, e manutenção de computador de robôtica e teoria e pratica.
+Nesse perfil você poderá acompanhar alguns projetos meu e minha evolução com a eletronica.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+**Forte abraço 👊🏻**
+1. Eletronica
+2. Teoria e pratica
+3. Robôtica
+4. montagem
+5. manutenção de computadores
+6. hardware
+7. manutenção em disponiveis moveis
+8. fundamentos da robôtica e I.A.
